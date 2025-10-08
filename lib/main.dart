@@ -23,10 +23,10 @@ class HomeScreen extends StatelessWidget {
       appBar: AppBar(title: Text('Home Screen')),
       body: Center(
         child: ElevatedButton(
-          child: Text('Go to Details'),
           onPressed: () {
             Navigator.pushNamed(context, '/details');
           },
+          child: Text('Open Details'),
         ),
       ),
     );
@@ -40,10 +40,10 @@ class DetailsScreen extends StatelessWidget {
       appBar: AppBar(title: Text('Details Screen')),
       body: Center(
         child: ElevatedButton(
-          child: Text('Go Back'),
           onPressed: () {
             Navigator.pop(context);
           },
+          child: Text('Back to Home'),
         ),
       ),
     );
